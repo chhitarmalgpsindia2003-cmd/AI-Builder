@@ -34,7 +34,7 @@ export async function chat(req, res){
     }
 
     project.status = "revising",
-    project.messages.push({role: "user", content: prompt, timestamps: new Date()});
+    project.messages.push({role: "user", content: prompt, timestamp: new Date()});
 
     await project.save();
     try {
